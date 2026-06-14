@@ -1,6 +1,6 @@
 # Sentinel-1 SAR-based Soil Moisture Estimation
 
-Remote sensing workflow for estimating relative soil moisture from Sentinel-1 SAR backscatter, developed for hydrological characterisation of a Lesser Himalayan forested catchment at the National Institute of Hydrology (NIH), Roorkee.
+Remote sensing workflow for estimating relative soil moisture from Sentinel-1 SAR backscatter, developed for hydrological characterisation of catchment.
 
 ## Overview
 
@@ -68,10 +68,7 @@ MTech Remote Sensing & GIS, Indian Institute of Remote Sensing (IIRS), ISRO
 
 [LinkedIn](https://www.linkedin.com/in/disha2902) | yadavdisha702@gmail.com
 
-## Related Publications
 
-- *GEE Coupled MMF Model for Sediment Yield Assessment in a Himalayan Watershed.* RWC, 2026.
-- *Land Surface Temperature Dynamics in a Lesser Himalayan Catchment.* IGWC, 2025.
 
 ## License
 
