@@ -2,8 +2,7 @@
   Sentinel-1 SAR-based Soil Moisture Estimation
   ------------------------------------------------
   Author: Disha Yadav
-  Context: Hydrological characterisation of a Lesser Himalayan
-           forested catchment, National Institute of Hydrology, Roorkee
+
 
   Description:
   This script processes Sentinel-1 GRD (VV, VH polarisation) imagery
@@ -21,7 +20,7 @@
 // 1. Define Area of Interest (AOI)
 // ---------------------------------------------------------
 // Replace with your catchment boundary shapefile/asset
-var aoi = ee.Geometry.Rectangle([78.00, 30.00, 78.50, 30.50]); // example bounding box
+var aoi = ee.Geometry.Rectangle([78.00, 30.00, 78.50, 30.50]); 
 
 // ---------------------------------------------------------
 // 2. Load Sentinel-1 GRD Collection
